@@ -1,0 +1,12 @@
+name: "My Awesome Project"
+description: "Created via AutoTrello"
+lists:
+  - name: "To Do"
+    cards:
+      - name: "Setup Environment"
+        description: "Install Python and dependencies"
+      - name: "Design Database"
+  - name: "Doing"
+    cards:
+      - name: "Implement Login"
+  - name: "Done"

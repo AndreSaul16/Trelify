@@ -1,0 +1,12 @@
+# Project Notes
+
+## Ideas
+- Research competitors
+- Sketch UI
+
+## Development
+- Setup Repo
+- Init React App
+
+## Marketing
+- Create Twitter account
